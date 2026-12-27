@@ -114,7 +114,8 @@ def main(c):
     for suf, t in (("", ["EL BOSQUE", "LA ORILLA Y EL PUENTE", "EL PUEBLO", "LA CASA"]), ("_en", ["THE FOREST", "THE RIVERSIDE AND THE BRIDGE", "THE VILLAGE", "HOME"])):
         x = en_filas(a, t)
         g("mapa" + suf, x)
-        g("mapa" + suf + "_peq", x.resize((x.width * 3 // 4, x.height * 3 // 4), Image.LANCZOS))
+        r = x.resize((x.width * 3 // 4, x.height * 3 // 4), Image.LANCZOS)
+        r.quantize(256, method=Image.Quantize.MAXCOVERAGE, dither=Image.Dither.NONE).save(os.path.join(c, "mapa" + suf + "_peq.png"), optimize=True)
     for n, t in FIGURAS.items():
         g("fig_" + n, tira(t))
     carga().resize((512, 384), 0).save(os.path.join(c, "pantalla_carga.png"), optimize=True)
