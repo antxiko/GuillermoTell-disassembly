@@ -1,0 +1,125 @@
+0x0103  # 0xD1BF: jp 0x0103, al acabar la cinta
+0x313A  # estado inicial, en 0x0119
+0x326B  # estado, de la tabla 0x5B37
+0x32B9  # estado, de la tabla 0x5B39
+0x32C9  # estado, de la tabla 0x5B3D
+0x32FB  # estado, de la tabla 0x5B3F
+0x3324  # estado, de la tabla 0x5B41
+0x3358  # estado, de la tabla 0x5B3B
+0x3452  # estado, de la tabla 0x5B4B
+0x346A  # estado, de la tabla 0x5B43
+0x3498  # estado, de la tabla 0x5B45
+0x34A3  # estado, de la tabla 0x5B47
+0x34AE  # rutina del tipo 1
+0x350F  # estado, de la tabla 0x5B49
+0x351D  # estado, de la tabla 0x5B7D
+0x353B  # estado, de la tabla 0x5B4D
+0x3582  # estado, de la tabla 0x5B4F
+0x35AC  # estado, de la tabla 0x5B51
+0x35C8  # estado, de la tabla 0x5B53
+0x35EB  # estado, de la tabla 0x5B55
+0x3619  # estado, de la tabla 0x5B5B
+0x3640  # estado, de la tabla 0x5B5D
+0x3650  # estado, de la tabla 0x5B5F
+0x3678  # estado, de la tabla 0x5B63
+0x3694  # estado, de la tabla 0x5B73
+0x36A5  # estado, de la tabla 0x5B65
+0x36ED  # estado, de la tabla 0x5B67
+0x377B  # estado, de la tabla 0x5B61
+0x37BD  # estado, de la tabla 0x5B6B
+0x37D2  # estado, de la tabla 0x5B6D
+0x37DF  # estado, de la tabla 0x5B6F
+0x37F6  # estado, de la tabla 0x5B71
+0x3846  # rutina del tipo 0
+0x3892  # estado, de la tabla 0x5B75
+0x38A5  # estado, de la tabla 0x5B77
+0x38F3  # estado, de la tabla 0x5B79
+0x3934  # estado, de la tabla 0x5B7B
+0x3950  # estado, de la tabla 0x5B57
+0x3978  # estado, de la tabla 0x5B7F
+0x3994  # estado, de la tabla 0x5B81
+0x39E8  # estado, de la tabla 0x5B83
+0x3A33  # estado, de la tabla 0x5B85
+0x3A63  # estado, de la tabla 0x5B87
+0x3A64  # estado, de la tabla 0x5B89
+0x3A7D  # estado, de la tabla 0x5B8B
+0x3A7E  # estado, de la tabla 0x5B95
+0x3ABA  # estado, de la tabla 0x5B8F
+0x3AEA  # estado, de la tabla 0x5B91
+0x3AF5  # estado, de la tabla 0x5B93
+0x3B1C  # estado, de la tabla 0x5B97
+0x3B4C  # estado, de la tabla 0x5B99
+0x3B7B  # estado, de la tabla 0x5B9B
+0x3B9A  # estado, de la tabla 0x5B9D
+0x3BD5  # estado, de la tabla 0x5B9F
+0x3BDD  # estado, de la tabla 0x5BA1
+0x3C02  # estado, de la tabla 0x5BA3
+0x3C3D  # estado, de la tabla 0x5BA5
+0x3C6A  # estado, de la tabla 0x5BA7
+0x3CB8  # rutina del tipo 25
+0x3D36  # estado, de la tabla 0x5BA9
+0x3D75  # estado, de la tabla 0x5BAB
+0x3D86  # estado, de la tabla 0x5BAD
+0x3D99  # estado, de la tabla 0x5BAF
+0x3DB2  # estado, de la tabla 0x5BB9
+0x3DEE  # estado, de la tabla 0x5BB1
+0x3DF7  # estado, de la tabla 0x5BB3
+0x3E17  # estado, de la tabla 0x5BB5
+0x3E27  # estado, de la tabla 0x5BB7
+0x3E59  # estado, de la tabla 0x5BBB
+0x3E7B  # estado, de la tabla 0x5BBD
+0x3EB2  # estado, de la tabla 0x5BBF
+0x3ED4  # estado, de la tabla 0x5BC1
+0x3EDD  # estado, de la tabla 0x5BC3
+0x3EE0  # estado, de la tabla 0x5BC5
+0x3EE5  # estado, de la tabla 0x5BC7
+0x3EF2  # estado, de la tabla 0x5BC9
+0x5C8F  # rutina del tipo 2
+0x88C7  # orden de la partitura, de la tabla 0x865C
+0x88D7  # orden de la partitura, de la tabla 0x865E
+0x8923  # orden de la partitura, de la tabla 0x8666
+0x892E  # orden de la partitura, de la tabla 0x8668
+0x8941  # orden de la partitura, de la tabla 0x866A
+0x8954  # orden de la partitura, de la tabla 0x866C
+0x8960  # orden de la partitura, de la tabla 0x8676
+0x8976  # orden de la partitura, de la tabla 0x866E
+0x899B  # orden de la partitura, de la tabla 0x8670
+0x89D2  # orden de la partitura, de la tabla 0x8672
+0x89DF  # orden de la partitura, de la tabla 0x8674
+0x8A0D  # orden de la partitura, de la tabla 0x8662
+0x8A2A  # orden de la partitura, de la tabla 0x8660
+0x8A33  # orden de la partitura, de la tabla 0x8664
+0x8A50  # orden de la partitura, de la tabla 0x865A
+0x8022  # la interrupcion, en 0x0038
+0x3321  # codigo que nadie llama
+0x45B8  # codigo que nadie llama
+0x4F00  # codigo que nadie llama
+0x4F32  # codigo que nadie llama
+0x4F6F  # codigo que nadie llama
+0x4FE0  # codigo que nadie llama
+0x5340  # codigo que nadie llama
+0x5392  # codigo que nadie llama
+0x5433  # codigo que nadie llama
+0x549A  # codigo que nadie llama
+0x54D8  # codigo que nadie llama
+0x57C1  # codigo que nadie llama
+0x57D6  # codigo que nadie llama
+0x57FB  # codigo que nadie llama
+0x8047  # codigo que nadie llama
+0x8054  # el gancho H.TIMI, en 0xFD9F
+0x8196  # codigo que nadie llama
+0x81E4  # codigo que nadie llama
+0x8231  # codigo que nadie llama
+0x8246  # codigo que nadie llama
+0x8280  # codigo que nadie llama
+0x829D  # codigo que nadie llama
+0x82AF  # codigo que nadie llama
+0x82CF  # codigo que nadie llama
+0x830B  # codigo que nadie llama
+0x8396  # codigo que nadie llama
+0x5002  # codigo que nadie llama
+0x53A7  # codigo que nadie llama
+0x82E2  # codigo que nadie llama
+0x82CE  # codigo que nadie llama
+0x8355  # codigo que nadie llama
+0x83A0  # codigo que nadie llama

@@ -1,0 +1,166 @@
+0119 la rutina de cada vuelta
+3f08 el nivel: donde se paran las ventanas
+3f0a fila donde empieza el nivel
+3f0c las ventanas del nivel
+3f12 pantallas a lo ancho
+3f16 la tabla de pantallas
+3f18 los dibujos de las losetas
+3f1a los colores de las losetas
+3f1c las zonas de color
+3f1e los suelos de cada pantalla
+3f20 las cuerdas de cada pantalla
+3f24 la lista de cosas del nivel
+3f26 la lista viva del nivel
+3f28 columna de la ventana en la pantalla
+3f29 fila de la ventana en la pantalla
+3f2a alto del cuadro, en losetas
+3f2b ancho del cuadro, en losetas
+3f2c columna de la esquina
+3f2d fila de la esquina
+3f2e alto de la ventana, en puntos
+3f30 ancho de la ventana, en medias losetas
+3f33 hacia donde no corre la ventana
+3f38 columna de la ventana
+3f3a fila de la ventana
+4d21 la tabla del reves, por la mitad
+4da1 donde va el cuadro en la VRAM
+4da3 donde se monta el cuadro
+4da9 la loseta vacia, linea 0
+4daa la loseta vacia, linea 1
+4dab la loseta vacia, linea 2
+4dac la loseta vacia, linea 3
+4dad la loseta vacia, linea 4
+4dae la loseta vacia, linea 5
+4daf la loseta vacia, linea 6
+4db0 la loseta vacia, linea 7
+4dd8 cuantos blancos hay
+4dd9 los blancos
+840a los dibujos que se usan
+840c los colores que se usan
+8655 H.TIMI: el gancho de la interrupcion
+8a5a las teclas de ahora
+8a5b las teclas de antes
+8a5c las pistolas ahora
+8a5d las pistolas antes
+8a5e que pistola ha disparado
+8a60 se deja a medias la vuelta por las fichas
+8a61 la semilla del azar
+8a63 donde va la letra
+8a66 su X, antes de moverse
+8a68 su Y, antes de moverse
+8a6a alto del que se mira
+8a6b ancho del que se mira
+8a6c que se busca: obstaculos o cuerdas
+8a6d el suelo o la cuerda con que ha topado
+8a6f la pared con que ha topado
+8a71 cuadros que se han esperado
+8a72 cuadros que han pasado
+8a73 el numero, en cinco cifras
+8a7a donde van los colores en la VRAM
+8a7c sprites que lleva
+8a8e X de la ventana, en losetas
+8a90 Y de la ventana, en losetas
+8a92 columna del trozo que se monta
+8a94 fila del trozo que se monta
+8a96 losetas que ha corrido a lo ancho
+8a97 losetas que ha corrido a lo alto
+8a98 columna de la pieza o la figura
+8a99 fila de la pieza o la figura
+8a9a alto de la pieza o la figura
+8a9b ancho de la pieza o la figura
+8a9c columnas que se ven
+8a9d filas que se ven
+8a9e la figura va del reves
+8aa0 la figura va encima de lo que haya
+8aa1 columnas que se quedan fuera por la izquierda
+8aa3 ancho del trozo
+8aa7 la pila, para volver a ponerla
+8aa9 donde se monta el mapa de losetas
+8aab el resto de la X, en medias losetas
+8aac la figura va corrida media loseta
+8aad el color de la figura
+8aae encima o con mascara
+8aaf cuantas pantallas caen a lo ancho
+8ab1 fila dentro de la primera pantalla
+8ab2 columna dentro de la primera pantalla
+8ab3 alto del trozo en la primera pantalla
+8ab4 ancho del trozo en la primera pantalla
+8ab7 columna del trozo en la segunda pantalla
+8ab8 columna del mapa en la segunda pantalla
+8ab9 columna dentro de la segunda pantalla
+8aba la primera pantalla que cae
+8abb ancho en la segunda pantalla
+8abc columna de la primera pantalla
+8abd la pantalla de abajo
+8abf la pantalla que se monta
+8ac0 lo que lleva montado a lo ancho
+8ac1 filas de la primera pantalla
+8ac2 fila del mapa en la pantalla de abajo
+8ac3 filas que faltan
+8ac4 filas de la pantalla de abajo
+8ac6 columnas que faltan
+8ac7 alto del trozo, otra vez
+8ac8 lo que lleva montado a lo alto
+8ac9 columna del trozo
+8aca fila del trozo
+8acb ancho del trozo que falta
+8acc alto del trozo que falta
+8acd fila de la pantalla
+8ace columna de la pantalla
+8acf el canal A de la musica
+8ad0 el canal A, desde el segundo byte
+8ae9 el canal B de la musica
+8b03 el canal C de la musica
+8b1d periodo del ruido, si ha cambiado
+8b1e la mezcla del PSG
+8b1f que canal se esta llevando
+8b20 la pila del canal A
+8b34 la pila del canal B
+8b48 la pila del canal C
+8b5c las fichas, desde antes de la primera
+8b5d las fichas a cero
+8b6e la ficha de Guillermo
+8b71 estado de Guillermo
+8b7a la Y del heroe
+8b7c la X de Guillermo
+8b80 las fichas de los del nivel
+8bda las fichas de los que nacen
+8d42 las tres ultimas fichas
+8dc0 la ultima ficha
+8dd2 fin de las fichas
+8dd3 el mapa de losetas de la ventana
+9053 los colores del cuadro
+9054 los colores del cuadro, a cero
+92d3 los dibujos de los sprites
+96d3 la tabla de sprites
+9a74 cuenta atras que nadie mira
+9a75 alto del primero
+9a76 ancho del primero
+9a77 alto del segundo
+9a79 cuadros que pasa en el suelo
+9a7a esta agachado, o ya ha pasado
+9a7c quien lleva las marcas
+9a7d donde van las marcas
+9a7f como nace la marca
+9a81 los puntos
+9a83 las vidas
+9a85 los ninios suben o bajan
+9a86 ya se puede seguir
+9a87 las flechas
+9a89 las manzanas acertadas
+9a8a variable que nadie mira
+9a8b si se juega, o el titulo
+9a8c manzanitas que ya tienen numero
+9a8d letras que han salido
+9a8e ya no viene el pajaro de las flechas
+9a8f las flechas no se gastan
+9a90 las vidas no se acaban
+9a91 fin de las variables
+9b91 los dibujos del marcador
+a221 las losetas del marcador
+b000 el cuadro que se monta
+f3e0 RG1SAV: el registro 1 del VDP
+f3eb BDRCLR: el color del borde
+fcc0 EXPTBL: la ranura de la BIOS
+fd9f H.TIMI: el gancho de la interrupcion
+fda0 H.TIMI, la direccion
